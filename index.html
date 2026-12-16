@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>wheelhotel. Every wheel has its place.</title>
+    <meta name="description" content="WheelHotel: tire and wheel storage software for shops. Coming soon." />
+    <link rel="canonical" href="https://wheelhotel.com/" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <meta name="theme-color" content="#283e5d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://wheelhotel.com/" />
+    <meta property="og:title" content="wheelhotel." />
+    <meta property="og:description" content="Every wheel has its place." />
+    <meta property="og:image" content="https://wheelhotel.com/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      :root { color-scheme: light dark; --bg: #ffffff; --fg: #283e5d; --muted: #6b778a; --accent: #efa22c; }
+      @media (prefers-color-scheme: dark) { :root { --bg: #18263a; --fg: #ffffff; --muted: #a9b4c4; } }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body {
+        background: var(--bg); color: var(--fg);
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        padding: 32px; text-align: center;
+      }
+      .logo { width: min(560px, 82vw); height: auto; }
+      .logo.dark { display: none; }
+      @media (prefers-color-scheme: dark) { .logo.light { display: none; } .logo.dark { display: block; } }
+      h1 { margin: 0; line-height: 0; }
+      p.slogan { margin: 28px 0 0; font-size: clamp(20px, 3.2vw, 30px); font-weight: 800; letter-spacing: -0.02em; }
+      p.slogan span { color: var(--accent); }
+      p.soon { margin: 14px 0 0; font-size: 15px; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>
+        <img class="logo light" src="/assets/wheelhotel-logo-horizontal-black.svg" width="531" height="79" alt="wheelhotel." />
+        <img class="logo dark" src="/assets/wheelhotel-logo-horizontal-white.svg" width="531" height="79" alt="" aria-hidden="true" />
+      </h1>
+      <p class="slogan">Every wheel has its <span>place.</span></p>
+      <p class="soon">Tire &amp; wheel storage software for shops. Coming soon.</p>
+    </main>
+  </body>
+</html>
